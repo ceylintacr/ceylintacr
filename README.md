@@ -4,9 +4,9 @@
 
 # Ceylin Tuğba Acar
 
-**Bilgisayar Mühendisliği Öğrencisi** · Kocaeli Üniversitesi
+**Computer Engineering Student** · Kocaeli University
 
-[![Portfolyo](https://img.shields.io/badge/Portfolyo-3A6DB5?style=for-the-badge&logo=googlechrome&logoColor=white)](https://ceylinacar.vercel.app)
+[![Portfolio](https://img.shields.io/badge/Portfolio-3A6DB5?style=for-the-badge&logo=googlechrome&logoColor=white)](https://ceylinacar.vercel.app)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/ceylin-acar-16460734b/)
 [![Gmail](https://img.shields.io/badge/Gmail-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:ceylinnntugbacar@gmail.com)
 
@@ -14,13 +14,13 @@
 
 ---
 
-Kocaeli Üniversitesi'nde Bilgisayar Mühendisliği 3. sınıf öğrencisiyim. Şu sıralar en çok oyun geliştirme ve siber güvenlik ilgimi çekiyor; ikisinde de projeler üreterek kendimi geliştiriyorum.
+3rd year Computer Engineering student, mostly interested in game development and cyber security.
 
-- Yaz 2026'da Kocaeli Üniversitesi Akıllı Sistemler Laboratuvarı'nda **yapay zeka** stajı yaptım.
-- Kocaeli Üniversitesi Bilgisayar Kulübü'nün (KOUBK) **sosyal medya ekibindeyim**.
-- Projelerimin detayları ve CV'm için **[portfolyo siteme](https://ceylinacar.vercel.app)** göz atabilirsin.
+- AI intern at Kocaeli University Intelligent Systems Lab (Summer 2026)
+- Social media team member at KOUBK (Computer Club)
+- More on my **[portfolio](https://ceylinacar.vercel.app)**
 
-## Teknolojiler
+## Tech
 
 <div align="center">
 
@@ -39,16 +39,16 @@ Kocaeli Üniversitesi'nde Bilgisayar Mühendisliği 3. sınıf öğrencisiyim. �
 
 </div>
 
-## Öne Çıkan Projeler
+## Projects
 
-| Proje | Teknoloji | Kısaca |
+| Project | Tech | About |
 |---|---|---|
-| [VulnLab](https://github.com/ceylintacr/vulnlab-simulator) | Python · Flask | SQLi, XSS, IDOR ve zayıf şifre saklamayı önce istismar edip sonra kapattığım eğitim laboratuvarı |
-| [Sudoku](https://github.com/ceylintacr/Sudoku-Oyunu) | Unity · C# | Denemeleri ana tahtayı bozmadan yapmayı sağlayan Sudoku |
-| [Çürüyen Saltanat](https://github.com/ceylintacr/Tower-Defense) | Unity 2D · C# | Kule savunma oyunu |
-| [Şifre Gücü Analizcisi](https://github.com/ceylintacr/password-strength-analyzer) · [demo](https://ceylintacr.github.io/password-strength-analyzer/) | JavaScript | Şifredeki desenleri bulup gerçek gücünü ölçen tarayıcı aracı |
-| [NoSQL → SQL Motoru](https://github.com/ceylintacr/NoSQL-to-SQL) | Python · SQL | Yapısı bilinmeyen JSON'u normalize SQL şemasına dönüştürür |
-| [Makale Graf Analizi](https://github.com/ceylintacr/Makale-Graf-Analizi) | C# · WPF | Atıf grafı üzerinde h-index, betweenness ve k-core analizi |
-| [Market Tahmin Analizi](https://github.com/ceylintacr/Market-Tahmin-Analizi) | Java | Sıfırdan yazılmış KNN ve Karar Ağacı ile kategori tahmini |
-| [Lidar Geometrik Analiz](https://github.com/ceylintacr/Lidar-Geometrik-Analiz) | C · C++ | 2D LIDAR verisinde RANSAC ile doğru tespiti |
-| [Console Notepad](https://github.com/ceylintacr/Console-Notepad) | C | Dosya gezgini ve geri al desteğiyle konsol metin editörü |
+| [VulnLab](https://github.com/ceylintacr/vulnlab-simulator) | Python · Flask | Web security lab for exploiting and fixing SQLi, XSS and IDOR |
+| [Sudoku](https://github.com/ceylintacr/sudoku-game) | Unity · C# | Sudoku where you can try moves without breaking the main board |
+| [Çürüyen Saltanat](https://github.com/ceylintacr/tower-defense) | Unity 2D · C# | Tower defense game |
+| [Password Strength Analyzer](https://github.com/ceylintacr/password-strength-analyzer) · [demo](https://ceylintacr.github.io/password-strength-analyzer/) | JavaScript | Finds patterns in a password to measure its real strength |
+| [NoSQL → SQL Engine](https://github.com/ceylintacr/nosql-to-sql) | Python · SQL | Turns unknown JSON into a normalized SQL schema |
+| [Article Graph Analysis](https://github.com/ceylintacr/article-graph-analysis) | C# · WPF | Citation graph analysis (h-index, betweenness, k-core) |
+| [Market Prediction](https://github.com/ceylintacr/market-prediction) | Java | Category prediction with KNN and Decision Tree written from scratch |
+| [Lidar Analysis](https://github.com/ceylintacr/lidar-geometric-analysis) | C · C++ | Line detection in 2D LIDAR data with RANSAC |
+| [Console Notepad](https://github.com/ceylintacr/console-notepad) | C | Console text editor with a file browser and undo |
