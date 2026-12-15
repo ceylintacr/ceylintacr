@@ -44,6 +44,8 @@
 | Project | Tech | About |
 |---|---|---|
 | [VulnLab](https://github.com/ceylintacr/vulnlab-simulator) | Python · Flask | Web security lab for exploiting and fixing SQLi, XSS and IDOR |
+| [Campus Reservation System](https://github.com/ceylintacr/campus-reservation-system) | Python · PySide6 | Booking app for campus rooms, labs and devices with pricing and waiting-list rules |
+| [Concurrent Reservation Server](https://github.com/ceylintacr/concurrent-reservation-server) | Python · Threading | Scheduling simulation (FCFS, SJF, Priority, RR) and a lock-based multi-threaded mode |
 | [Sudoku](https://github.com/ceylintacr/sudoku-game) | Unity · C# | Sudoku where you can try moves without breaking the main board |
 | [Çürüyen Saltanat](https://github.com/ceylintacr/tower-defense) | Unity 2D · C# | Tower defense game |
 | [Password Strength Analyzer](https://github.com/ceylintacr/password-strength-analyzer) · [demo](https://ceylintacr.github.io/password-strength-analyzer/) | JavaScript | Finds patterns in a password to measure its real strength |
