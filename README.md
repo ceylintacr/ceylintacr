@@ -6,7 +6,7 @@
 
 **Computer Engineering Student** · Kocaeli University
 
-[![Portfolio](https://img.shields.io/badge/Portfolio-3A6DB5?style=for-the-badge&logo=googlechrome&logoColor=white)](https://ceylinacar.vercel.app)
+[![Portfolio](https://img.shields.io/badge/Portfolio-3A6DB5?style=for-the-badge&logo=googlechrome&logoColor=white)](https://ceylintacr.github.io/portfolio/)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/ceylin-acar-16460734b/)
 [![Gmail](https://img.shields.io/badge/Gmail-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:ceylinnntugbacar@gmail.com)
 
@@ -18,7 +18,7 @@
 
 - AI intern at Kocaeli University Intelligent Systems Lab (Summer 2026)
 - Social media team member at KOUBK (Computer Club)
-- More on my **[portfolio](https://ceylinacar.vercel.app)**
+- More on my **[portfolio](https://ceylintacr.github.io/portfolio/)**
 
 ## Tech
 
